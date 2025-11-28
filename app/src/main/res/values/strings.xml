@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Remote</string>
+
+    <!-- Remote Buttons -->
+    <string name="btn_power">Power</string>
+    <string name="btn_volume_up">Volume Up</string>
+    <string name="btn_volume_down">Volume Down</string>
+    <string name="btn_channel_up">Channel Up</string>
+    <string name="btn_channel_down">Channel Down</string>
+    <string name="btn_mute">Mute</string>
+    <string name="btn_menu">Menu</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_up">Up</string>
+    <string name="btn_down">Down</string>
+    <string name="btn_left">Left</string>
+    <string name="btn_right">Right</string>
+    <string name="btn_source">Source</string>
+    <string name="btn_info">Info</string>
+    <string name="btn_exit">Exit</string>
+
+    <!-- Number pad -->
+    <string name="btn_0">0</string>
+    <string name="btn_1">1</string>
+    <string name="btn_2">2</string>
+    <string name="btn_3">3</string>
+    <string name="btn_4">4</string>
+    <string name="btn_5">5</string>
+    <string name="btn_6">6</string>
+    <string name="btn_7">7</string>
+    <string name="btn_8">8</string>
+    <string name="btn_9">9</string>
+
+    <!-- Setup -->
+    <string name="setup_title">Select Your TV Brand</string>
+    <string name="setup_subtitle">Choose your TV brand to get started</string>
+    <string name="setup_search_hint">Search brands...</string>
+
+    <!-- Messages -->
+    <string name="error_no_ir">Your device does not have an IR blaster</string>
+    <string name="error_ir_failed">Failed to send IR signal</string>
+    <string name="success_ir_sent">Signal sent</string>
+    <string name="msg_point_at_tv">Point your phone at the TV</string>
+
+    <!-- Brands -->
+    <string name="brand_samsung">Samsung</string>
+    <string name="brand_lg">LG</string>
+    <string name="brand_sony">Sony</string>
+    <string name="brand_vizio">Vizio</string>
+    <string name="brand_panasonic">Panasonic</string>
+    <string name="brand_tcl">TCL</string>
+    <string name="brand_hisense">Hisense</string>
+    <string name="brand_sharp">Sharp</string>
+    <string name="brand_toshiba">Toshiba</string>
+    <string name="brand_philips">Philips</string>
+</resources>

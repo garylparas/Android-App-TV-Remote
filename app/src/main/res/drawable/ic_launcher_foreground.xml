@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle with gradient effect -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M54,18m-32,0a32,32 0,1 1,64 0a32,32 0,1 1,-64 0"/>
+
+    <!-- Inner lighter circle for depth -->
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M54,20m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"/>
+
+    <!-- Modern remote body - rounded rectangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,28h20c3.3,0 6,2.7 6,6v40c0,3.3 -2.7,6 -6,6h-20c-3.3,0 -6,-2.7 -6,-6v-40c0,-3.3 2.7,-6 6,-6z"/>
+
+    <!-- Power button ring -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M54,38m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"/>
+
+    <!-- Power icon inside button -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M54,35v3M51,36.5a3.5,3.5 0,1 0,6 0"/>
+
+    <!-- Navigation D-pad - outer ring -->
+    <path
+        android:fillColor="#E5E7EB"
+        android:pathData="M54,54m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"/>
+
+    <!-- Navigation arrows -->
+    <!-- Up arrow -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M54,47l3,4h-6z"/>
+    <!-- Down arrow -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M54,61l3,-4h-6z"/>
+    <!-- Left arrow -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M47,54l4,-3v6z"/>
+    <!-- Right arrow -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M61,54l-4,-3v6z"/>
+
+    <!-- OK button center -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M54,54m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+
+    <!-- Volume/Channel buttons row -->
+    <path
+        android:fillColor="#D1D5DB"
+        android:pathData="M42,68h6c1,0 2,0.9 2,2s-0.9,2 -2,2h-6c-1,0 -2,-0.9 -2,-2s0.9,-2 2,-2z"/>
+    <path
+        android:fillColor="#D1D5DB"
+        android:pathData="M60,68h6c1,0 2,0.9 2,2s-0.9,2 -2,2h-6c-1,0 -2,-0.9 -2,-2s0.9,-2 2,-2z"/>
+
+    <!-- IR signal waves emanating from top -->
+    <path
+        android:fillColor="#A5B4FC"
+        android:fillAlpha="0.6"
+        android:pathData="M54,22c-3,0 -5.5,-2 -5.5,-4.5s2.5,-4.5 5.5,-4.5s5.5,2 5.5,4.5s-2.5,4.5 -5.5,4.5"
+        android:strokeWidth="1.5"
+        android:strokeColor="#A5B4FC"/>
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="1.2"
+        android:strokeColor="#C7D2FE"
+        android:pathData="M48,16a8,8 0,0 1,12 0"/>
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="1"
+        android:strokeColor="#E0E7FF"
+        android:pathData="M45,13a12,12 0,0 1,18 0"/>
+
+</vector>
